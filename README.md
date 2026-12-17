@@ -16,6 +16,25 @@
 
 ---
 
+## 📸 界面预览
+
+### 灵动岛收起态（动态提取封面配色渲染歌词）
+<div align="center">
+  <img src="docs/screenshots/notch-compact.png" width="520" alt="Melo 灵动岛收起态" />
+</div>
+
+### 灵动岛展开态（播放控制与多行滚动歌词）
+<div align="center">
+  <img src="docs/screenshots/notch-expanded.jpg" width="680" alt="Melo 灵动岛展开态" />
+</div>
+
+### 沉浸式大窗歌词（景深模糊与封面氛围背景）
+<div align="center">
+  <img src="docs/screenshots/full-lyrics.jpg" width="760" alt="Melo 沉浸式大窗歌词" />
+</div>
+
+---
+
 ## ✨ 核心特性
 
 - **🎧 灵动岛歌词（Dynamic Island）**
@@ -96,6 +115,8 @@ chmod +x scripts/build-app.sh
 ```text
 Melo/
 ├── Package.swift
+├── docs/
+│   └── screenshots/              # README 界面预览截图
 ├── Resources/
 │   ├── Info.plist
 │   ├── AppIcon.png
